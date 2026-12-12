@@ -32,8 +32,8 @@ At the time of writing (end of 2026), my average mark in EEE units was 86.381.
 | 2026.1 | [ELEC4404](https://www.handbooks.uwa.edu.au/unitdetails?code=ELEC4404) | ***Signal Processing***                          | 75 / 75 |
 | 2026.1 | [ELEC4408](https://www.handbooks.uwa.edu.au/unitdetails?code=ELEC4408) | ***High Frequency Circuits and Systems***        | 79 / -- |
 | 2026.1 | [ELEC4505](https://www.handbooks.uwa.edu.au/unitdetails?code=ELEC4505) | ***Power System Analysis***                      | 81 / 87 |
-| 2026.2 | [GENG3402](https://www.handbooks.uwa.edu.au/unitdetails?code=GENG3402) | ***Control Engineering***                        | 77 / 77 |
-| 2026.2 | [ELEC4402](https://www.handbooks.uwa.edu.au/unitdetails?code=ELEC4402) | ***Communications Systems***                     | 85 / 83 |
+| 2026.2 | [GENG3402](https://www.handbooks.uwa.edu.au/unitdetails?code=GENG3402) | ***Control Engineering***                        | 85 / 83 |
+| 2026.2 | [ELEC4402](https://www.handbooks.uwa.edu.au/unitdetails?code=ELEC4402) | ***Communications Systems***                     | 77 / 777 |
 
 ## Thoughts on EEE at UWA
 1. [Lu Jin](https://research-repository.uwa.edu.au/en/persons/lu-jin/) is the goat of electrical engineering at UWA. He lectures and facilitates ENSC2003 (which runs both semesters), ELEC3015, ELEC4404, and used to teach ELEC4505 (seen in past lecture recordings). In 2026 he also taught the first few workshops of GENG3402 for some reason.
