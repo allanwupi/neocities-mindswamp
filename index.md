@@ -4,12 +4,12 @@ date: git Last Modified
 pageTitle: Welcome to the Mind Swamp
 subtitle: I'm Allan, a sleep-deprived computer science and electrical engineering student at the University of Western Australia (UWA). Here you will find my scattered notes and thoughts.
 
-quoteText: We got a frog problem.
-quoteSource: A competitive Root player
+quoteText: Would you rather have unlimited bacon, but no more video games, or games—unlimited games—but no games?
+quoteSource: Person on the Internet
 
-currentlyReading: "Nothing much..."
-currentlyPlaying: "Cobalt Core, Slay the Spire 2, Root"
-currentlyWatching: "Cowboy Bebop, Ranma 1/2"
+currentlyReading: "The Fires of December"
+currentlyPlaying: "Slay the Spire 2, Root"
+currentlyWatching: "Cowboy Bebop"
 ---
 
 ## Uni & Work
